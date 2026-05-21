@@ -1,0 +1,29 @@
+{
+  "name": "agente-relatorios",
+  "version": "1.0.0",
+  "description": "Agente AI para análise de screenshots e geração de relatórios usando Claude",
+  "main": "agente-simples.js",
+  "scripts": {
+    "start": "node agente-simples.js",
+    "analise": "node agente-simples.js",
+    "test": "node teste.js",
+    "build": "tsc",
+    "ts": "ts-node relatorio-agente-producao.ts",
+    "exemplo": "ts-node exemplos-uso.ts"
+  },
+  "keywords": ["claude", "anthropic", "screenshot", "relatorio", "ai", "vision"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
